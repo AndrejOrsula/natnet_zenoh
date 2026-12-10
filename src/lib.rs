@@ -1,6 +1,6 @@
 //! Bridge OptiTrack NatNet motion capture to Zenoh and ROS 2 (`rmw_zenoh`).
 //!
-//! Start with the [README](https://github.com/SpaceRL/natnet_zenoh#readme) for
+//! Start with the [README](https://github.com/AndrejOrsula/natnet_zenoh#readme) for
 //! the `natnet_zenoh` binary. For library use:
 //!
 //! - Configure and validate with [`config::Config::load`],
