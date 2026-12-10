@@ -11,6 +11,7 @@ ignore = [
     { id = "RUSTSEC-2024-0436", reason = "paste unmaintained; proc macro used by zenoh-keyexpr" },
     { id = "RUSTSEC-2025-0134", reason = "rustls-pemfile unmaintained; only with TLS-based links" },
     { id = "RUSTSEC-2024-0449", reason = "unsafe-libyaml unmaintained; serde_yaml in zenoh-config" },
+    { id = "RUSTSEC-2026-0542", reason = "humantime unmaintained; used by uhlc in zenoh" },
 ]
 
 [licenses]
