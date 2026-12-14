@@ -58,7 +58,7 @@ tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 xxhash-rust = { version = "0.8", features = ["xxh3"] }
 
 [target.'cfg(any(unix, windows))'.dependencies]
-if-addrs = { version = "0.15", features = ["link-local"] }
+if-addrs = { version = "0.16", features = ["link-local"] }
 
 [lints.rust]
 unsafe_code = "forbid"
