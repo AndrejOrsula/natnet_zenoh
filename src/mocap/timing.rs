@@ -164,7 +164,7 @@ impl Stamper {
     }
 
     fn ticks(&self, t: u64) -> Option<f64> {
-        (self.frequency > 0 && t > 0).then(|| t as f64 / self.frequency as f64)
+        (self.frequency > 0 && t > 0).then_some(t as f64 / self.frequency as f64)
     }
 
     /// The server-clock time of the frame's mid-exposure, seconds, when the
